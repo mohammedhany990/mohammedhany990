@@ -69,7 +69,7 @@ Spring Boot library management system with a REST API.
 
 **Architecture**
 
-<img src="https://img.shields.io/badge/Microservices-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Event--Driven-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Clean_Architecture-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/CQRS-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Transactional_Outbox-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Design_Patterns-0d1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Microservices-30363D?style=for-the-badge"/> <img src="https://img.shields.io/badge/REST_APIs-30363D?style=for-the-badge"/> <img src="https://img.shields.io/badge/Event--Driven-30363D?style=for-the-badge"/> <img src="https://img.shields.io/badge/Clean_Architecture-30363D?style=for-the-badge"/> <img src="https://img.shields.io/badge/CQRS-30363D?style=for-the-badge"/> <img src="https://img.shields.io/badge/Transactional_Outbox-30363D?style=for-the-badge"/> <img src="https://img.shields.io/badge/Design_Patterns-30363D?style=for-the-badge"/>
 
 **Messaging**
 
@@ -81,7 +81,7 @@ Spring Boot library management system with a REST API.
 
 **Auth**
 
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/> <img src="https://img.shields.io/badge/Refresh_Token_Rotation-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-30363D?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/> <img src="https://img.shields.io/badge/Refresh_Token_Rotation-30363D?style=for-the-badge"/>
 
 **DevOps**
 
