@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mohammedhany990/mohammedhany990/main/assets/typing.svg" alt="Backend Developer, Java and Spring Boot, ASP.NET Core, Kafka"/>
+  <img src="https://raw.githubusercontent.com/mohammedhany990/mohammedhany990/main/assets/typing.svg?v=2" alt="Backend Developer, Java and Spring Boot, ASP.NET Core, Kafka"/>
 </div>
 
 <p align="center">
@@ -13,43 +13,67 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammed-hany-68a44b240/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mohammedhanymaher990@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mohammedhany990&label=Profile%20views&color=6DB33F&style=for-the-badge"/>
 </p>
 
 ---
 
 ## Featured projects
 
-### [Sabeel](https://github.com/mohammedhany990/Sabeel)
-Islamic lifestyle platform: page-by-page Mushaf reader, prayer times with adhan settings, tafsir, tasbih, Hijri calendar and more, in Arabic and English.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🕌 [Sabeel](https://github.com/mohammedhany990/Sabeel)
+Islamic lifestyle platform: page-by-page Mushaf reader, prayer times with adhan settings, tafsir, tasbih and Hijri calendar, in Arabic and English.
 - 12 Spring Boot apps (API gateway + 11 services), Kafka with a transactional outbox and idempotent consumers
 - JWT access tokens with refresh rotation, PostgreSQL, MongoDB, Redis rate limiting
-- Angular frontend, GitHub Actions CI with integration smoke tests and browser e2e
+- Angular frontend, CI with integration smoke tests and browser e2e
 
-`Java` `Spring Boot` `Kafka` `PostgreSQL` `MongoDB` `Redis` `Angular` `Docker Compose`
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
 
-### [Ride-Hailing System](https://github.com/mohammedhany990/ridehailingsystem)
+</td>
+<td width="50%" valign="top">
+
+### 🚗 [Ride-Hailing System](https://github.com/mohammedhany990/ridehailingsystem)
 Full-stack ride-hailing platform with rider and driver apps.
 - 12 Spring Boot microservices behind a gateway, Eureka and Spring Cloud Config
 - Kafka event-driven Stripe payments (test mode), fare negotiation, RS256 JWT
 - Angular 20 app with dark/light themes and English/Arabic RTL
 - CI-gated end-to-end browser journey on the full Docker Compose stack
 
-`Java` `Spring Cloud` `Kafka` `Angular` `Docker Compose` `GitHub Actions`
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 
-### [E-Commerce Microservices (.NET)](https://github.com/mohammedhany990/ECommerceMicroservices)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 [E-Commerce Microservices (.NET)](https://github.com/mohammedhany990/ECommerceMicroservices)
 E-commerce platform built as ASP.NET Core 9 microservices with Clean Architecture.
-- Services for products, categories, cart, orders, payments (Stripe), shipping, notifications and users, behind an API gateway
+- Services for products, cart, orders, payments (Stripe), shipping, notifications and users, behind an API gateway
 - CQRS with MediatR, Entity Framework Core, JWT authentication, RabbitMQ messaging
 - Each service isolated with its own domain, application and infrastructure layers
 
-`C#` `ASP.NET Core` `Clean Architecture` `CQRS` `MediatR` `EF Core` `RabbitMQ` `Stripe`
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/CQRS_+_MediatR-68217A?style=flat-square"/> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
 
-### [Banking System](https://github.com/mohammedhany990/banking-system-spring-microservices)
+</td>
+<td width="50%" valign="top">
+
+### 🏦 [Banking System](https://github.com/mohammedhany990/banking-system-spring-microservices)
 Banking backend split into Spring Boot microservices.
 
-### [Library Management](https://github.com/mohammedhany990/library-management-springboot)
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Microservices-6DB33F?style=flat-square"/>
+
+### 📚 [Library Management](https://github.com/mohammedhany990/library-management-springboot)
 Spring Boot library management system with a REST API.
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/REST_API-30363D?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/mohammedhany990?tab=repositories">➡️ More projects on my repositories tab</a></p>
 
 ---
 
