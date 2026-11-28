@@ -1,9 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a4731,100:6DB33F&height=200&section=header&text=Mohammed%20Hany&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20.NET&descAlignY=60&descSize=20"/>
+  <img width="100%" src="https://raw.githubusercontent.com/mohammedhany990/mohammedhany990/main/assets/header.svg" alt="Mohammed Hany - Backend Developer"/>
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Backend+Developer;Java+%26+Spring+Boot+Microservices;ASP.NET+Core+%26+.NET+APIs;Event-Driven+Systems+with+Kafka;Clean+APIs%2C+Secure+Auth%2C+Docker;Always+Learning%2C+Always+Building" alt="Typing SVG"/></a>
+  <img src="https://raw.githubusercontent.com/mohammedhany990/mohammedhany990/main/assets/typing.svg" alt="Backend Developer, Java and Spring Boot, ASP.NET Core, Kafka"/>
 </div>
 
 <p align="center">
@@ -20,61 +20,36 @@
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🕌 [Sabeel](https://github.com/mohammedhany990/Sabeel)
-Islamic lifestyle platform: page-by-page Mushaf reader, prayer times with adhan settings, tafsir, tasbih and Hijri calendar, in Arabic and English.
+### [Sabeel](https://github.com/mohammedhany990/Sabeel)
+Islamic lifestyle platform: page-by-page Mushaf reader, prayer times with adhan settings, tafsir, tasbih, Hijri calendar and more, in Arabic and English.
 - 12 Spring Boot apps (API gateway + 11 services), Kafka with a transactional outbox and idempotent consumers
 - JWT access tokens with refresh rotation, PostgreSQL, MongoDB, Redis rate limiting
-- Angular frontend, CI with integration smoke tests and browser e2e
+- Angular frontend, GitHub Actions CI with integration smoke tests and browser e2e
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+`Java` `Spring Boot` `Kafka` `PostgreSQL` `MongoDB` `Redis` `Angular` `Docker Compose`
 
-</td>
-<td width="50%" valign="top">
-
-### 🚗 [Ride-Hailing System](https://github.com/mohammedhany990/ridehailingsystem)
+### [Ride-Hailing System](https://github.com/mohammedhany990/ridehailingsystem)
 Full-stack ride-hailing platform with rider and driver apps.
 - 12 Spring Boot microservices behind a gateway, Eureka and Spring Cloud Config
 - Kafka event-driven Stripe payments (test mode), fare negotiation, RS256 JWT
 - Angular 20 app with dark/light themes and English/Arabic RTL
 - CI-gated end-to-end browser journey on the full Docker Compose stack
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+`Java` `Spring Cloud` `Kafka` `Angular` `Docker Compose` `GitHub Actions`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 [E-Commerce Microservices](https://github.com/mohammedhany990/ECommerceMicroservices)
+### [E-Commerce Microservices (.NET)](https://github.com/mohammedhany990/ECommerceMicroservices)
 E-commerce platform built as ASP.NET Core 9 microservices with Clean Architecture.
-- Services for products, cart, orders, payments (Stripe), shipping, notifications and users, behind an API gateway
-- CQRS with MediatR, Entity Framework Core, JWT authentication
+- Services for products, categories, cart, orders, payments (Stripe), shipping, notifications and users, behind an API gateway
+- CQRS with MediatR, Entity Framework Core, JWT authentication, RabbitMQ messaging
 - Each service isolated with its own domain, application and infrastructure layers
 
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/CQRS_+_MediatR-68217A?style=flat-square"/> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+`C#` `ASP.NET Core` `Clean Architecture` `CQRS` `MediatR` `EF Core` `RabbitMQ` `Stripe`
 
-</td>
-<td width="50%" valign="top">
-
-### 🏦 [Banking System](https://github.com/mohammedhany990/banking-system-spring-microservices)
+### [Banking System](https://github.com/mohammedhany990/banking-system-spring-microservices)
 Banking backend split into Spring Boot microservices.
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-
-### 📚 [Library Management](https://github.com/mohammedhany990/library-management-springboot)
+### [Library Management](https://github.com/mohammedhany990/library-management-springboot)
 Spring Boot library management system with a REST API.
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://github.com/mohammedhany990?tab=repositories">➡️ More projects on my repositories tab</a></p>
 
 ---
 
@@ -84,16 +59,37 @@ Spring Boot library management system with a REST API.
   <img src="https://skillicons.dev/icons?i=java,spring,kafka,rabbitmq,postgres,mongodb,redis,docker,kubernetes,linux,git,angular,cs,dotnet&perline=7"/>
 </p>
 
-| Area | Tools |
-|------|-------|
-| Languages | Java, C#, SQL, TypeScript |
-| Backend | Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Hibernate, ASP.NET Core, Entity Framework Core |
-| Architecture | Microservices, REST APIs, event-driven design, Clean Architecture, CQRS, transactional outbox, design patterns |
-| Messaging | Apache Kafka, RabbitMQ, SignalR |
-| Data | PostgreSQL, MySQL, SQL Server, MongoDB, Redis |
-| Auth | JWT, refresh token rotation |
-| DevOps | Docker, Docker Compose, GitHub Actions, Linux, Git, Maven |
-| Docs and testing | Swagger / OpenAPI, JUnit, Mockito |
+**Languages**
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+
+**Backend**
+
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/> <img src="https://img.shields.io/badge/JPA_+_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge"/>
+
+**Architecture**
+
+<img src="https://img.shields.io/badge/Microservices-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Event--Driven-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Clean_Architecture-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/CQRS-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Transactional_Outbox-0d1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Design_Patterns-0d1117?style=for-the-badge"/>
+
+**Messaging**
+
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/> <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+
+**Data**
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+
+**Auth**
+
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/> <img src="https://img.shields.io/badge/Refresh_Token_Rotation-000000?style=for-the-badge"/>
+
+**DevOps**
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
+
+**Testing and docs**
+
+<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white"/> <img src="https://img.shields.io/badge/Mockito-25A162?style=for-the-badge"/> <img src="https://img.shields.io/badge/Swagger_+_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
 
 ---
 
@@ -132,5 +128,5 @@ Spring Boot library management system with a REST API.
 <p align="center"><i>First, solve the problem. Then, write clean, scalable, and maintainable code.</i></p>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:1a4731,100:0d1117&height=120&section=footer"/>
+  <img width="100%" src="https://raw.githubusercontent.com/mohammedhany990/mohammedhany990/main/assets/footer.svg" alt=""/>
 </div>

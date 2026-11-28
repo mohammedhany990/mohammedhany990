@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="44" viewBox="0 0 600 44">
+  <defs>
+    <style>
+      .line { opacity: 0; font: 600 24px 'Courier New', Courier, monospace; fill: #6DB33F; animation: cycle 15s linear infinite; }
+      @keyframes cycle {
+        0% { opacity: 0; }
+        3% { opacity: 1; }
+        17% { opacity: 1; }
+        20% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect width="600" height="44" fill="none"/>
+  <text class="line" x="300" y="30" text-anchor="middle" style="animation-delay: 0s">Backend Developer</text>
+  <text class="line" x="300" y="30" text-anchor="middle" style="animation-delay: 3s">Java &amp; Spring Boot Microservices</text>
+  <text class="line" x="300" y="30" text-anchor="middle" style="animation-delay: 6s">ASP.NET Core &amp; .NET APIs</text>
+  <text class="line" x="300" y="30" text-anchor="middle" style="animation-delay: 9s">Event-Driven Systems with Kafka</text>
+  <text class="line" x="300" y="30" text-anchor="middle" style="animation-delay: 12s">Always Learning, Always Building</text>
+</svg>

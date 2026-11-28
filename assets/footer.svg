@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="120" viewBox="0 0 854 120">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6DB33F"/>
+      <stop offset="50%" stop-color="#1a4731"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <style>
+      .wave3 { animation: driftf 11s linear infinite; }
+      .wave4 { animation: driftf 17s linear infinite reverse; opacity: 0.5; }
+      @keyframes driftf { from { transform: translateX(0); } to { transform: translateX(-427px); } }
+    </style>
+  </defs>
+  <rect width="854" height="120" fill="url(#bgf)"/>
+  <g transform="translate(0,70)">
+    <path class="wave4" fill="#0d1117" d="M0,25 C71,45 142,5 213,25 C284,45 356,5 427,25 C498,45 569,5 640,25 C711,45 783,5 854,25 C925,45 996,5 1067,25 C1138,45 1210,5 1281,25 L1281,50 L0,50 Z"/>
+    <path class="wave3" fill="#0d1117" d="M0,35 C71,50 142,20 213,35 C284,50 356,20 427,35 C498,50 569,20 640,35 C711,50 783,20 854,35 C925,50 996,20 1067,35 C1138,50 1210,20 1281,35 L1281,50 L0,50 Z"/>
+  </g>
+</svg>
