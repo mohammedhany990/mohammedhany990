@@ -1,13 +1,13 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a4731,100:6DB33F&height=200&section=header&text=Mohammed%20Hany&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Microservices&descAlignY=60&descSize=20"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a4731,100:6DB33F&height=200&section=header&text=Mohammed%20Hany&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20.NET&descAlignY=60&descSize=20"/>
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Spring+Boot+%26+Microservices;Event-Driven+Systems+with+Kafka;Clean+APIs%2C+Secure+Auth%2C+Docker;Always+Learning%2C+Always+Building" alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Backend+Developer;Java+%26+Spring+Boot+Microservices;ASP.NET+Core+%26+.NET+APIs;Event-Driven+Systems+with+Kafka;Clean+APIs%2C+Secure+Auth%2C+Docker;Always+Learning%2C+Always+Building" alt="Typing SVG"/></a>
 </div>
 
 <p align="center">
-  I build backend systems with Java and Spring Boot: REST APIs, event-driven microservices, secure auth, and Docker-based setups that run with one command.
+  I build backend systems with Java / Spring Boot and C# / ASP.NET Core: REST APIs, event-driven microservices, secure auth, and Docker-based setups that run with one command.
 </p>
 
 <p align="center">
@@ -37,6 +37,14 @@ Full-stack ride-hailing platform with rider and driver apps.
 
 `Java` `Spring Cloud` `Kafka` `Angular` `Docker Compose` `GitHub Actions`
 
+### [E-Commerce Microservices (.NET)](https://github.com/mohammedhany990/ECommerceMicroservices)
+E-commerce platform built as ASP.NET Core 9 microservices with Clean Architecture.
+- Independent services for products, categories, cart, orders, payments (Stripe), shipping, notifications and user management, behind an API gateway
+- CQRS with MediatR, Entity Framework Core, JWT authentication
+- Each service isolated with its own domain, application and infrastructure layers
+
+`C#` `ASP.NET Core` `Clean Architecture` `CQRS` `MediatR` `EF Core` `Stripe`
+
 ### [Banking System](https://github.com/mohammedhany990/banking-system-spring-microservices)
 Banking backend split into Spring Boot microservices.
 
@@ -54,10 +62,10 @@ Spring Boot library management system with a REST API.
 | Area | Tools |
 |------|-------|
 | Languages | Java, C#, SQL, TypeScript |
-| Backend | Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Hibernate, ASP.NET Core |
-| Architecture | Microservices, REST APIs, event-driven design, transactional outbox, design patterns |
-| Messaging | Apache Kafka, RabbitMQ |
-| Data | PostgreSQL, MySQL, MongoDB, Redis |
+| Backend | Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Hibernate, ASP.NET Core, Entity Framework Core |
+| Architecture | Microservices, REST APIs, event-driven design, Clean Architecture, CQRS, transactional outbox, design patterns |
+| Messaging | Apache Kafka, RabbitMQ, SignalR |
+| Data | PostgreSQL, MySQL, SQL Server, MongoDB, Redis |
 | Auth | JWT, refresh token rotation |
 | DevOps | Docker, Docker Compose, GitHub Actions, Linux, Git, Maven |
 | Docs and testing | Swagger / OpenAPI, JUnit, Mockito |
