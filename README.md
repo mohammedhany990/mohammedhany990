@@ -48,6 +48,17 @@ Full-stack ride-hailing platform with rider and driver apps.
 <tr>
 <td width="50%" valign="top">
 
+### 🏦 [Hany Bank](https://github.com/mohammedhany990/banking-system-spring-microservices)
+Full-stack online banking platform: Spring Boot microservices behind a Spring Cloud Gateway, with an Angular 18 app in English and Arabic (RTL), light and dark themes.
+- Accounts, transfers, cards (freeze, limits, block), loans with repayment schedules, standing orders and bill pay
+- JWT with refresh-token rotation and reuse detection, TOTP two-factor auth, audit trail, PostgreSQL
+- Eureka discovery, Spring Cloud Config, RabbitMQ notifications, Docker Compose, and a CI Playwright journey over the real stack
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-30363D?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
 ### 🛒 [E-Commerce Microservices (.NET)](https://github.com/mohammedhany990/ECommerceMicroservices)
 E-commerce platform built as ASP.NET Core 9 microservices with Clean Architecture.
 - Services for products, cart, orders, payments (Stripe), shipping, notifications and users, behind an API gateway
@@ -57,23 +68,32 @@ E-commerce platform built as ASP.NET Core 9 microservices with Clean Architectur
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/CQRS_+_MediatR-68217A?style=flat-square"/> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🏦 [Banking System](https://github.com/mohammedhany990/banking-system-spring-microservices)
-Banking backend split into Spring Boot microservices.
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Microservices-6DB33F?style=flat-square"/>
-
 ### 📚 [Library Management](https://github.com/mohammedhany990/library-management-springboot)
-Spring Boot library management system with a REST API.
+Spring Boot REST API for a library: books, authors, publishers, users, enrollments and borrowing.
+- CRUD endpoints for every entity, with DTO mapping and request validation
+- JPA/Hibernate on MySQL, layered controller / service / repository design
+- Swagger UI for every endpoint and one consistent JSON error shape from a global exception handler
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/REST_API-30363D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/JPA_+_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Swagger_+_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black"/> <img src="https://img.shields.io/badge/REST_API-30363D?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### ➡️ More projects
+- [Talabat.APIs](https://github.com/mohammedhany990/Talabat.APIs): food delivery API on ASP.NET Core 6, Onion Architecture, JWT with refresh tokens, Stripe payments
+- [Skinet.API](https://github.com/mohammedhany990/Skinet.API): e-commerce API, Clean Architecture and CQRS, Redis cart, Stripe, unit tests
+- [MatchMaker](https://github.com/mohammedhany990/MatchMaker): dating app backend with SignalR real-time chat, EF Core and SQL Server
+- [quiz-app-microservices](https://github.com/mohammedhany990/quiz-app-microservices): quiz app split into Spring Boot microservices
+
+<a href="https://github.com/mohammedhany990?tab=repositories">All repositories →</a>
 
 </td>
 </tr>
 </table>
-
-<p align="center"><a href="https://github.com/mohammedhany990?tab=repositories">➡️ More projects on my repositories tab</a></p>
 
 ---
 
